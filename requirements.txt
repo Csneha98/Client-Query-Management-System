@@ -1,0 +1,5 @@
+pandas
+streamlit
+altair
+# Uncomment if using MySQL instead of SQLite:
+# mysql-connector-python
